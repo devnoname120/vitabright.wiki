@@ -7,7 +7,7 @@ See image below for more information. Note that a line in `vitabright_lut.txt` c
 
 For example the `Green V171` value corresponds to the voltage value (after multiplication + offset) that will be output by the screen for a pixel that needs to display a green value of 171 (color values are between 0 and 255).
 
-I believe that values between two lookup values are [interpolated](https://en.wikipedia.org/wiki/Linear_interpolation). Say the screen wants to display Green V190. There is no corresponding value so it will interpolate it from Green V171 and Green V255. 
+I believe that values between two lookup values are [interpolated](https://en.wikipedia.org/wiki/Linear_interpolation). Say the screen wants to display `Green V190`. There is no corresponding value so it will interpolate it from `Green V171` and `Green V255`. 
 
 
 # References:
