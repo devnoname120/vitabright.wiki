@@ -2,7 +2,7 @@
 - Each line corresponds to a brightness level. First lines in the file correspond to high brightness levels, and last lines to low brightness levels.
 - A line has 21 values, which are actually 7 groups of 3 RGB colors for a given brightness level.
 
-See image below for more information. Note that a line in `vitabright_lut.txt` corresponds to a column in this image (from P2 to P22). The parameter (cd/m²) is the [luminance](https://en.wikipedia.org/wiki/Luminance), so each value corresponds to a brightness level.
+See image below for more information. Note that a line in `vitabright_lut.txt` corresponds to a column in this image (from P2 to P22). The parameter (cd/m²) is the [luminance](https://en.wikipedia.org/wiki/Luminance), so each column corresponds to a brightness level.
 ![Gamma table image](https://user-images.githubusercontent.com/2824100/56417169-5d819a00-6293-11e9-97d9-d477b1ab7049.png)
 
 For example the `Green V171` value corresponds to the voltage value (after multiplication + offset) that will be output by the screen for a pixel that needs to display a green value of 171 (color values are between 0 and 255).
