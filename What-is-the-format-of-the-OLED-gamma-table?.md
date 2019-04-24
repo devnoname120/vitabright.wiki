@@ -9,6 +9,7 @@ For example the `Green V171` value corresponds to the voltage value (after multi
 
 I believe that values between two lookup values are [interpolated](https://en.wikipedia.org/wiki/Linear_interpolation). Say the screen wants to display `Green V190`. There is no corresponding value so it will interpolate it from `Green V171` and `Green V255`. 
 
+Last but not least: built a cool new gamma table? Contribute it back by opening an issue on the repo! 👍
 
 # References:
 - AMS495QA04 Datasheet: https://wiki.henkaku.xyz/vita/File:AMS495QA04_Ver2.0_20121113_201509238327.pdf
