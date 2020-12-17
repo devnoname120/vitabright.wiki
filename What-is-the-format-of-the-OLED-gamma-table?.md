@@ -1,3 +1,5 @@
+[See here](https://github.com/devnoname120/vitabright/issues/24#issuecomment-747100141) for a modded version of vitabright that allows experimenting with gamma tables without restarting your Vita!
+
 # Format of the [vitabright_lut.txt](https://github.com/devnoname120/vitabright/blob/master/oled/assets/vitabright_lut.txt) file:
 - Each line corresponds to a brightness level. First lines in the file correspond to high brightness levels, and last lines to low brightness levels.
 - A line has 21 values, which are actually 7 groups of 3 RGB colors, each group corresponding to a specific grayscale value.
