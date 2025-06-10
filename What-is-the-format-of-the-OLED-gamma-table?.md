@@ -14,6 +14,6 @@ I believe that values between two lookup values are [interpolated](https://en.wi
 Last but not least: built a cool new gamma table? Contribute it back by opening an issue on the repo! 👍
 
 # References:
-- AMS495QA04 Datasheet: https://wiki.henkaku.xyz/vita/File:AMS495QA04_Ver2.0_20121113_201509238327.pdf
+- AMS495QA04 Datasheet: https://wiki.henkaku.xyz/vita/File:AMS495QA04_datasheet_V5.pdf
 - US20140118228A1 Patent Application about the gamma table system: https://patents.google.com/patent/US20140118228
 - HENkaku's Wiki Page about OLED: https://wiki.henkaku.xyz/vita/SceOled
